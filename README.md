@@ -12,7 +12,7 @@ Lilarmoria is an immersive 3D bookstore built in Unreal Engine 5, where players 
 
 On a rainy evening, the player steps into Lilarmoria, a quiet bookstore with a small café, warmly lit by lamps, candles and a fireplace. Lilora, the store's mysterious owner, welcomes the player and asks a few questions about the kind of story they are looking for. Based on the player's answers, she guides them to an untitled book waiting among the classics on the shelves.
 
-When the player reaches for it, the book slides out of the shelf, turns towards the player and opens with a soft glow. It becomes a doorway into the world of a classic novel, where a flower arbour offers a place to read. After closing the book, the player returns to the bookstore and is free to stay a little longer, settling in at the café or in front of the fireplace.
+When the player reaches for it, the book slides out of the shelf, turns towards the player and opens with a soft glow. It becomes a doorway into the world of a classic novel, where a flower arbour offers a place to read. After closing the book, the player returns to the bookstore and is free to stay a little longer, settling in at the café or in front of the fireplace with a book.
 
 ---
 
@@ -26,8 +26,9 @@ When the player reaches for it, the book slides out of the shelf, turns towards 
 |---|---|
 | ![Fireplace](Screenshots/03_fireplace.png) | ![Armchair corner](Screenshots/04_armchair_corner.png) |
 | ![Café](Screenshots/05_cafe.png) | ![Café counter](Screenshots/06_cafe_counter.png) |
-| ![Piano corner](Screenshots/14_piano_corner.png) | ![Window seat](Screenshots/09_window_seat.png) |
-| ![Desk](Screenshots/08_desk.png) | ![Reading corner](Screenshots/07_reading_corner.png) |
+| ![Reading corner](Screenshots/07_reading_corner.png) | ![Desk](Screenshots/08_desk.png) |
+
+![Window seat](Screenshots/09_window_seat.png)
 
 ### Interaction
 
