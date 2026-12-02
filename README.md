@@ -28,7 +28,9 @@ When the player reaches for it, the book slides out of the shelf, turns towards 
 | ![Café](Screenshots/05_cafe.png) | ![Café counter](Screenshots/06_cafe_counter.png) |
 | ![Reading corner](Screenshots/07_reading_corner.png) | ![Desk](Screenshots/08_desk.png) |
 
-![Window seat](Screenshots/09_window_seat.png)
+<p align="center">
+  <img src="Screenshots/09_window_seat.png" alt="Window seat" width="50%">
+</p>
 
 ### Interaction
 
