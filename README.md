@@ -4,11 +4,11 @@ Lilarmoria is an immersive 3D bookstore built in Unreal Engine 5, where players 
 
 **Status:** Playable demo completed in December 2026. Development continues (September 2026 – present). This repository presents the project through a video, screenshots and the original C++ source code.
 
-<h3 align="center"><a href="https://youtu.be/wpVC5gSsGe4">▶ Watch the demo video</a></h3>
-
 <p align="center">
   <a href="https://youtu.be/wpVC5gSsGe4"><img src="Screenshots/00_thumbnail.jpg" alt="Lilarmoria demo video" width="640"></a>
 </p>
+
+<h3 align="center"><a href="https://youtu.be/wpVC5gSsGe4">▶ Watch the demo video</a></h3>
 
 ---
 
