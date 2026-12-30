@@ -6,7 +6,7 @@ Lilarmoria is an immersive 3D bookstore built in Unreal Engine 5, where players 
 
 ### ▶ [Watch the demo video](https://youtu.be/wpVC5gSsGe4)
 
-[![Lilarmoria demo video](Screenshots/00_thumbnail.jpg)](https://youtu.be/wpVC5gSsGe4)
+<a href="https://youtu.be/wpVC5gSsGe4"><img src="Screenshots/00_thumbnail.jpg" alt="Lilarmoria demo video" width="640"></a>
 
 ---
 
